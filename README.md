@@ -7,14 +7,14 @@
 
 - 🔭 I’m currently working on [solution-studio-pro](https://github.com/muggle-showan03/solution-studio-pro)
 
-- 🌱 I’m currently learning **Java**
+- 🌱 I’m currently learning **Java and SpringBoot Framework**
 
 - 📫 How to reach me **wasimshowan03@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
-<a href="https://linkedin.com/in/www.linkedin.com/in/wasim-showan-6aa62b209" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="www.linkedin.com/in/wasim-showan-6aa62b209" height="30" width="40" /></a>
-<a href="https://www.topcoder.com/members/742202" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/topcoder.svg" alt="742202" height="30" width="40" /></a>
+<a href="https://www.linkedin.com/in/wasim-showan-6aa62b209/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="www.linkedin.com/in/wasim-showan-6aa62b209" height="30" width="40" /></a>
+
 </p>
 
 <h3 align="left">Languages and Tools:</h3>
